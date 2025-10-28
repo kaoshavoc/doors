@@ -43,7 +43,7 @@
 
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
-#include <ArduinoOTA.h>
+#include <ArduinoOTA.h>               // Do not use the library named exactly this
 
 // You should get Auth Token in the Blynk App.
 // Go to the Project Settings (nut icon).
